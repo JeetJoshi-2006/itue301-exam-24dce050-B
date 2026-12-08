@@ -115,6 +115,13 @@ npm run build
 ```
 `DoctorPanel` is loaded via `React.lazy` and `Suspense`, emitting a dedicated JavaScript chunk (`dist/assets/DoctorPanel-*.js`) separate from the main application bundle.
 
+| Asset | Purpose | Raw Size | Gzip Size |
+| --- | --- | --- | --- |
+| `dist/index.html` | App HTML entry | 0.44 kB | 0.30 kB |
+| `dist/assets/index-CF2Nfoib.css` | Application styles | 6.67 kB | 1.91 kB |
+| `dist/assets/DoctorPanel-A5FZ2gW9.js` | Lazy-loaded `DoctorPanel` chunk | 2.66 kB | 1.09 kB |
+| `dist/assets/index-CTUmefeI.js` | Main React application bundle | 343.84 kB | 111.42 kB |
+
 ---
 
 ## Seeded Demo Credentials (Password: `Password@123`)
