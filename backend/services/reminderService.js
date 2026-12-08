@@ -24,7 +24,7 @@ const processReminder = async (appointmentId) => {
     await new Promise((resolve) => setTimeout(resolve, 150));
 
     console.log(
-      `[ReminderService] Reminder dispatched -> Appointment ${appointment.appointmentNo} | Patient: ${patientName} | Doctor: ${doctorName} | Date: ${dateStr} | Slot: ${appointment.timeSlot} | Type: ${appointment.visitType}`
+      `[REMINDER] done -> Appointment ${appointment.appointmentNo} | Patient: ${patientName} | Doctor: ${doctorName} | Date: ${dateStr} | Slot: ${appointment.timeSlot} | Type: ${appointment.visitType}`
     );
   } catch (error) {
     console.error(`[ReminderService] Failed to process reminder for ${appointmentId}:`, error.message);
